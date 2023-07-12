@@ -1,2 +1,2 @@
-- [Home](Home.md)
-- [Full Doc](FullDoc.md)
+- [[Home]]
+- [[Full Doc]]
