@@ -1,2 +1,2 @@
 - [[Home]]
-- [[Full Doc]]
+- [Full Doc](FullDoc)
